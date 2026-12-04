@@ -1,7 +1,7 @@
 // Offline support. Network first (so updates show up right away), cache as fallback.
 // Only this site's own files are handled; the account server and book search go straight to the network.
-const CACHE = 'study-tracker-20261204161515';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/apple-touch-icon.png'];
+const CACHE = 'study-tracker-20261204162933';
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
